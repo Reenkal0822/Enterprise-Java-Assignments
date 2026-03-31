@@ -1,0 +1,64 @@
+Enterprise Java
+
+
+Topic : EJB
+
+
+
+Q. 1
+Write an Application
+for Currency Converter which can convert the currency of any country to the currency of any country. Use EJB to encapsulate the conversion logic. Keep
+the currency conversion factors into database. Create a suitable
+database
+
+
+Q.2.
+Create a Stateful bean that records as how many times a client visits a particular web page. The bean stores the record of client
+IP Address and no of visits to the page in a table in the database. (use,
+jdbc, servlets, ejb)
+
+
+Q.3
+: Create a table ProductMaster and Category Master with Product table
+having product id, product name, price, stock, category id
+columns. Category Master has a category id, category name. Perform CRUD
+operations on category and product. Prepare an appropriate user
+interface, write the logic in EJB. Use JDBC for database operations.
+
+
+Q.4
+Create a Shopping cart for the Book Shop and allow customers to purchase
+multiple books. Maintain the shopping cart and finally produce the
+bill. Use an appropriate database and data structure.
+
+Assignment4_2
+
+Q.1 Write messaging beans which accepts operation_code tablename,
+cloumnnames and values in a string . The pean parses the string and
+perform the operation on table. The message format is following
+
+<operation>:,<table_name>:<columnname1,
+columnname2...><value1,value2..)<where clause>
+
+eg.
+“I:emp: ename,sal,phone:’prakash’,3400,234567’:’’
+
+or
+“U:emp: sal:3400:where empid=5”
+
+or
+“D:emp: :where empid=5”
+
+I,
+U,D stands for Insert update and delete respectively.
+
+
+
+Q.2.
+Write three messaging beans which subscribe to a TOPIC based message
+queue. Create a Java Servlet client which sends a greeting message to
+thr TOPIC destination in JMS. All the three MDBs which subsribe the
+queue should recieve the message asynchronously at the same time and
+send the message to server log.
+
+

@@ -1,0 +1,4 @@
+com/mycompany/fashionstore/JakartaRestConfiguration.class
+Servlet/DBConnection.class
+com/mycompany/fashionstore/resources/JakartaEE10Resource.class
+Servlet/RegistrationServlet.class

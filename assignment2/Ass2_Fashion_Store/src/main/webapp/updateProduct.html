@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <title>Update Product</title>
+</head>
+<body>
+
+<h2>Update Product</h2>
+
+<form action="UpdateProductServlet" method="post">
+
+<input type="hidden" name="pid" value="${pid}">
+
+Name: <input type="text" name="product_name" value="${name}" required><br><br>
+
+Price: <input type="number" name="price" value="${price}" required><br><br>
+
+Unit: <input type="text" name="unit" value="${unit}"><br><br>
+
+Discount: <input type="number" name="discount" value="${discount}"><br><br>
+
+Category:
+<select name="cid" id="categoryList"></select><br><br>
+
+Stock: <input type="number" name="stock" value="${stock}"><br><br>
+
+<input type="submit" value="Update Product">
+
+</form>
+
+<script>
+fetch('LoadCategoryServlet')
+.then(res => res.text())
+.then(data => document.getElementById("categoryList").innerHTML = data);
+</script>
+
+</body>
+</html>

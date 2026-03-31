@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <title>Add Category</title>
+</head>
+<body>
+
+<h2>Add Category</h2>
+
+<form action="AddCategoryServlet" method="post">
+    Category Name: <input type="text" name="category_name" required><br><br>
+    <input type="submit" value="Add Category">
+</form>
+
+<hr>
+
+<h3>Category List</h3>
+
+<iframe src="ViewCategoryServlet" width="100%" height="300"></iframe>
+
+</body>
+</html>

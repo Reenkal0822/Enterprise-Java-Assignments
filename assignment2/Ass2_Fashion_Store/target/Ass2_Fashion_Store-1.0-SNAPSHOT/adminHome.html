@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <title>Admin Panel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .panel {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        .panel a {
+            display: block;
+            text-decoration: none;
+            padding: 20px 40px;
+            background-color: #4CAF50;
+            color: white;
+            font-weight: bold;
+            border-radius: 8px;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+        .panel a:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Admin Panel</h1>
+
+<div class="panel">
+    <a href="addCategory.html">Category Master</a>
+    <a href="addProduct.html">Product Master</a>
+    <a href="AdminReportServlet">View Reports</a>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+com/mycompany/visitcountapp/JakartaRestConfiguration.class
+ejb/VisitBean.class
+Entity/PageVisits.class
+servlets/VisitServlet.class
+ejb/VisitBeanLocal.class
+com/mycompany/visitcountapp/resources/JakartaEE10Resource.class

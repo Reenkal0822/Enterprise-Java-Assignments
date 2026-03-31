@@ -1,0 +1,3 @@
+artifactId=CurrencyConverterApp
+groupId=com.mycompany
+version=1.0-SNAPSHOT

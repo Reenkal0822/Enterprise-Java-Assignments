@@ -1,0 +1,8 @@
+ejb/BookBeanLocal.class
+com/mycompany/q4/resources/JakartaEE10Resource.class
+com/mycompany/q4/JakartaRestConfiguration.class
+ejb/BookBean.class
+ejb/CartBean.class
+servlets/CartServlet.class
+util/DBConnection.class
+ejb/CartBeanLocal.class
